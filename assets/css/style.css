@@ -1,0 +1,22 @@
+.sidebar {
+    background-color: #0a0a23;
+    color: white;
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    padding: 1rem;
+    transition: all 0.3s ease;
+}
+.sidebar ul li a:hover {
+    background-color: #1a1a3d;
+    border-radius: 8px;
+}
+main {
+    margin-left: 250px;
+    padding: 2rem;
+    animation: fadeIn 0.5s ease-in;
+}
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
